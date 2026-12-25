@@ -2,6 +2,6 @@
   "versionCode": 2,
   "versionName": "1.1",
   "apkUrl": "https://github.com/mdrashedulislamfiverr5415-png/autoupdatetest/releases/download/v1/app-debug.apk",
-  "notes": "• নতুন ডিজাইন\n• ছবি লোডিং আরও দ্রুত\n• ছোট ভুল ঠিক করা হয়েছে",
+  "notes": "What's New in Version 1.1\n\n• Redesigned User Interface: A cleaner, more modern, and intuitive user experience.\n• Performance Optimization: Improved image loading speed and overall application responsiveness.\n• Bug Fixes & Stability: Resolved minor issues and enhanced application reliability.\n• Overall Improvements: Refined application performance for a smoother and more consistent experience.",
   "force": false
 }
